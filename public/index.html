@@ -3,211 +3,142 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Om Kachchi Ghani – Wood-pressed oils, Durgapura, Jaipur</title>
-<meta name="description" content="Om Kachchi Ghani (Om Traders), Durgapura, Jaipur. Wood-pressed (kachchi ghani) mustard, groundnut, til, coconut and more, pressed fresh in our shop. 100% purity guarantee, fixed rates.">
+<title>Om Kachchi Ghani – Wood-pressed oils, Jaipur</title>
+<meta name="description" content="Om Kachchi Ghani (Om Traders), Durgapura, Jaipur. Wood-pressed mustard, groundnut, til and coconut oil, pressed fresh in our shop. 100% purity guarantee, fixed rates.">
 <meta name="theme-color" content="#1C1710">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,600&family=Inter:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
 <style>
-:root{--ink:#1C1710;--ink2:#261F15;--line:#3A3022;--paper:#F7F0E1;--card:#FFFBF2;--cardline:#EADFC8;--gold:#E6A419;--red:#A3281C;--muted:#6B5B45;--mutedd:#C9BBA2;--text:#241C12}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--text);background:var(--paper);-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1240px;margin:0 auto}
-.serif{font-family:Fraunces,Georgia,serif}
-.hi{font-family:'Tiro Devanagari Hindi',serif}
-.eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
-.dark .eyebrow{color:var(--gold)}
-h2.title{margin:14px 0 0;font-family:Fraunces,serif;font-weight:800;font-size:clamp(34px,4.4vw,60px);line-height:1.03;letter-spacing:-.02em}
-.dark{background:var(--ink);color:var(--paper)}
-section{padding:112px 5%}
-.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:16px;padding:16px 28px;border-radius:999px;transition:transform .2s,background .2s,box-shadow .2s;cursor:pointer;border:0}
-.btn:hover{transform:translateY(-2px)}
-.btn-gold{background:var(--gold);color:var(--ink)}
-.btn-gold:hover{box-shadow:0 10px 30px rgba(230,164,25,.35)}
-.btn-ghost{border:1px solid #6B5B45;color:var(--paper);font-weight:500}
-.btn-ghost:hover{background:rgba(247,240,225,.06)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-
-/* nav */
-header{position:sticky;top:0;z-index:50;background:rgba(28,23,16,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--paper);padding:0 5%;transition:transform .35s ease,box-shadow .35s}
-header.hide{transform:translateY(-100%)}
-header.shadow{box-shadow:0 8px 30px rgba(0,0,0,.25)}
-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
-.logo{display:flex;align-items:center;gap:12px}
-.logo-mark{width:44px;height:44px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-size:24px}
-.logo b{display:block;font-family:Fraunces,serif;font-weight:600;font-size:20px;line-height:1.1}
-.logo small{font-size:12px;color:var(--mutedd);letter-spacing:.08em}
-.links{display:flex;align-items:center;gap:28px;font-size:15px;color:#E7DCC6}
-.links a:not(.btn){position:relative;padding:6px 0}
-.links a:not(.btn)::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--gold);transition:width .3s}
-.links a:not(.btn):hover::after{width:100%}
-.links .btn{padding:12px 22px;font-size:15px}
-.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--paper);width:44px;height:44px;border-radius:12px;cursor:pointer}
-@media (max-width:860px){
- .menu-btn{display:grid;place-items:center}
- .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--ink);padding:8px 5% 24px;border-top:1px solid var(--line);display:none}
- .links.open{display:flex}
- .links a:not(.btn){padding:16px 0;border-bottom:1px solid var(--line)}
- .links .btn{margin-top:16px;justify-content:center}
-}
-
 /* hero */
-.hero{padding:56px 5% 96px}
-.hero-grid{display:flex;flex-wrap:wrap;align-items:center;gap:56px}
-.hero-copy{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:28px}
+.hero{padding:48px 5% 96px;position:relative;overflow:hidden}
+.hero-grid{display:flex;flex-wrap:wrap;align-items:center;gap:40px}
+.hero-copy{flex:1 1 480px;display:flex;flex-direction:column;gap:28px;position:relative;z-index:2}
 .pill{display:inline-flex;align-self:flex-start;align-items:center;gap:10px;border:1px solid #4A3E2A;border-radius:999px;padding:8px 16px;font-size:13px;color:#E6C47A;letter-spacing:.04em}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(230,164,25,.6);animation:pulse 2.2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(230,164,25,0)}100%{box-shadow:0 0 0 0 rgba(230,164,25,0)}}
-.hero h1{margin:0;font-family:Fraunces,serif;font-weight:800;font-size:clamp(42px,6vw,84px);line-height:.98;letter-spacing:-.02em}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(230,164,25,.6)}70%{box-shadow:0 0 0 10px rgba(230,164,25,0)}100%{box-shadow:0 0 0 0 rgba(230,164,25,0)}}
+.hero h1{margin:0;font-family:Fraunces,serif;font-weight:800;font-size:clamp(42px,6vw,84px);line-height:.98;letter-spacing:-.02em;text-wrap:balance}
 .hero h1 em{color:var(--gold);font-weight:600}
-.hero p.lead{margin:0;font-size:19px;line-height:1.6;color:#D9CCB3;max-width:540px}
+.lead{margin:0;font-size:19px;line-height:1.6;color:#D9CCB3;max-width:540px}
 .ctas{display:flex;flex-wrap:wrap;gap:14px}
 .stats{display:flex;flex-wrap:wrap;gap:40px;padding-top:20px;border-top:1px solid var(--line)}
 .stat b{display:block;font-family:Fraunces,serif;font-size:38px;font-weight:600;color:var(--gold)}
 .stat span{font-size:14px;color:var(--mutedd)}
-.hero-art{flex:1 1 440px;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.hero-art .tall{grid-row:span 2;height:520px;width:100%;object-fit:cover;border-radius:220px 220px 24px 24px}
-.hero-art .sq{height:251px;width:100%;object-fit:cover;object-position:center 40%;border-radius:24px}
-.hero-badge{background:var(--gold);color:var(--ink);border-radius:24px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;height:251px}
-.hero-badge .hi{font-size:26px;line-height:1.2}
-.hero-badge small{display:block;font-size:14px;margin-top:6px;font-weight:500}
-.float{animation:float 6s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-8px)}}
-@media (max-width:560px){.hero-art .tall{height:380px}.hero-art .sq,.hero-badge{height:181px}.hero-badge .hi{font-size:20px}}
+.stage{flex:1 1 460px;position:relative;height:620px}
+.sun{position:absolute;left:50%;top:50%;width:min(520px,92%);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 50% 45%,#F2B53A 0,#E6A419 45%,#B87F0F 100%)}
+.ring{position:absolute;left:50%;top:50%;width:min(600px,104%);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1px dashed #4A3E2A;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.btl{position:absolute;bottom:40px;width:auto;max-width:none;filter:drop-shadow(0 30px 30px rgba(0,0,0,.45))}
+.btl.c{left:50%;transform:translateX(-50%);height:560px;z-index:3}
+.btl.l{left:8%;height:440px;z-index:2;animation-delay:-2s}
+.btl.r{right:8%;height:440px;z-index:2;animation-delay:-4s}
+.btl.c.float{animation-name:floatc}
+@keyframes floatc{0%,100%{transform:translateX(-50%)}50%{transform:translate(-50%,-12px)}}
+.shadow-pl{position:absolute;left:50%;bottom:22px;width:70%;height:36px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(rgba(0,0,0,.55),rgba(0,0,0,0) 70%)}
+.tagf{position:absolute;z-index:4;background:var(--paper);color:var(--text);border-radius:16px;padding:10px 14px;font-size:13px;font-weight:600;box-shadow:0 14px 30px rgba(0,0,0,.3)}
+.tagf b{display:block;font-family:Fraunces,serif;font-size:20px}
+@media(max-width:600px){.stage{height:460px}.btl.c{height:410px}.btl.l,.btl.r{height:310px}.btl.l{left:0}.btl.r{right:0}.tagf{display:none}}
 
 /* marquee */
 .marquee{background:var(--gold);color:var(--ink);padding:18px 0;overflow:hidden}
 .marq{display:flex;gap:56px;white-space:nowrap;width:max-content;animation:mq 40s linear infinite;font-family:Fraunces,serif;font-size:24px;font-weight:600}
 @keyframes mq{to{transform:translateX(-50%)}}
 
-/* section heads */
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:56px}
-.head p{margin:0;max-width:400px;font-size:17px;line-height:1.6;color:var(--muted)}
-.dark .head p{color:var(--mutedd)}
-
-/* unit toggle */
-.toggle{display:inline-flex;background:#EFE4CC;border-radius:999px;padding:5px;gap:4px}
-.toggle button{border:0;background:none;font:600 14px Inter,sans-serif;color:var(--muted);padding:10px 18px;border-radius:999px;cursor:pointer;transition:background .25s,color .25s}
+/* products */
+.toggle{display:inline-flex;flex-wrap:wrap;background:#EFE4CC;border-radius:999px;padding:5px;gap:4px}
+.toggle button{border:0;background:none;font:600 14px Inter,sans-serif;color:var(--muted);padding:12px 18px;border-radius:999px;cursor:pointer;transition:background .25s,color .25s;min-height:44px}
 .toggle button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-
-/* product cards */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
 .card{background:var(--card);border-radius:28px;overflow:hidden;border:1px solid var(--cardline);transition:transform .35s ease,box-shadow .35s ease}
 .card:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(60,40,10,.16)}
-.card .ph{height:340px;overflow:hidden;position:relative}
-.card .ph img{width:100%;height:100%;object-fit:cover;object-position:center 45%;transition:transform .7s ease}
-.card:hover .ph img{transform:scale(1.06)}
-.tag{position:absolute;top:16px;left:16px;background:rgba(28,23,16,.82);color:var(--paper);font-size:12px;font-weight:600;padding:7px 12px;border-radius:999px;letter-spacing:.04em}
+.card .shot{height:360px;position:relative;display:flex;align-items:flex-end;justify-content:center;padding-bottom:26px;overflow:hidden;background:var(--tint)}
+.card .shot::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.35);top:44px;left:50%;transform:translateX(-50%)}
+.card .shot::after{content:"";position:absolute;bottom:18px;left:50%;width:55%;height:22px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(rgba(40,25,5,.35),rgba(40,25,5,0) 70%)}
+.card .shot img{position:relative;z-index:1;height:310px;width:auto;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card .shot img.wide{height:250px}
+.card:hover .shot img{transform:translateY(-10px) rotate(-3deg)}
+.tag{position:absolute;top:16px;left:16px;z-index:2;background:var(--ink);color:var(--paper);font-size:12px;font-weight:600;padding:7px 12px;border-radius:999px;letter-spacing:.04em}
 .card .body{padding:26px 28px 30px;display:flex;flex-direction:column;gap:10px}
 .card h3{margin:0;font-family:Fraunces,serif;font-size:28px;font-weight:600}
-.card .nm{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.card .nm .hi{font-size:20px;color:var(--red)}
+.nm{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.nm .hi{font-size:20px;color:var(--red)}
 .card p{margin:0;font-size:15px;line-height:1.55;color:var(--muted)}
 .price{display:flex;justify-content:space-between;align-items:center;margin-top:8px;padding-top:16px;border-top:1px dashed #DCCDAE}
 .price .u{font-size:14px;color:var(--muted)}
-.price .v{font-family:Fraunces,serif;font-size:30px;font-weight:800;transition:opacity .2s}
+.price .v{font-family:Fraunces,serif;font-size:30px;font-weight:800;transition:opacity .2s;white-space:nowrap}
 .price .v.na{font-size:17px;font-weight:600;color:var(--muted)}
-
-/* specialty */
 .spec{margin-top:28px;background:var(--ink);color:var(--paper);border-radius:28px;padding:36px;display:flex;flex-wrap:wrap;gap:32px;align-items:center}
-.spec-h{flex:1 1 260px}
-.spec-h h3{margin:8px 0 0;font-family:Fraunces,serif;font-size:30px;font-weight:600;line-height:1.15}
+.spec-h{flex:1 1 260px}.spec-h h3{margin:8px 0 0;font-family:Fraunces,serif;font-size:30px;font-weight:600;line-height:1.15}
 .spec-list{flex:3 1 560px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
 .chip{background:var(--ink2);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
-.chip .n{font-size:15px;font-weight:600}
-.chip .n .hi{color:var(--gold);font-weight:400;margin-left:4px}
-.chip .p{font-family:Fraunces,serif;font-size:24px;font-weight:600;color:var(--gold);margin-top:6px}
+.chip .n{font-size:15px;font-weight:600}.chip .n .hi{color:var(--gold);font-weight:400;margin-left:4px}
+.chip .p{font-family:Fraunces,serif;font-size:24px;font-weight:600;color:var(--gold);margin-top:6px;white-space:nowrap}
 .chip .p small{font-family:Inter,sans-serif;font-size:13px;font-weight:400;color:var(--mutedd)}
 
-/* process */
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;counter-reset:s}
-.step{background:var(--ink2);border:1px solid var(--line);border-radius:24px;padding:30px 26px;display:flex;flex-direction:column;gap:18px;transition:border-color .3s,transform .3s}
-.step:hover{border-color:#6B5B45;transform:translateY(-4px)}
-.step .top{display:flex;justify-content:space-between;align-items:center}
-.step .num{font-family:Fraunces,serif;font-size:40px;font-weight:800;color:#4A3E2A}
-.step h3{margin:0;font-family:Fraunces,serif;font-size:23px;font-weight:600}
-.step p{margin:0;font-size:15px;line-height:1.6;color:var(--mutedd)}
-.step.gold{background:var(--gold);color:var(--ink);border-color:var(--gold)}
-.step.gold p{color:#3A2C14}.step.gold .num{color:#B37E0E}
-.ticks{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+/* inside the ghani */
+.reel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.reel .vid:nth-child(even){margin-top:48px}
+@media(max-width:900px){.reel{grid-template-columns:repeat(2,minmax(0,1fr))}.reel .vid:nth-child(even){margin-top:28px}}
+.ticks{display:flex;flex-wrap:wrap;gap:12px}
 .ticks span{border:1px solid #4A3E2A;border-radius:999px;padding:10px 18px;font-size:14px;color:#E7DCC6}
+.inside-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
 
-/* pricing table */
+/* pricing */
 .center{text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px;margin-bottom:48px}
 .center p{margin:0;font-size:17px;line-height:1.6;color:var(--muted);max-width:600px}
 .notice{display:inline-flex;align-items:center;gap:10px;background:#FBE3DA;color:#7A1D13;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500}
 .table-box{background:var(--card);border:1px solid var(--cardline);border-radius:28px;overflow-x:auto}
-table{width:100%;min-width:640px;border-collapse:collapse;font-size:16px}
-th{background:var(--text);color:var(--paper);text-align:left;font-weight:600;padding:22px 20px}
+table{width:100%;min-width:620px;border-collapse:collapse;font-size:16px}
+th{background:var(--text);color:var(--paper);text-align:left;font-weight:600;padding:20px}
 th small{display:block;font-weight:400;font-size:12px;color:var(--mutedd);margin-top:2px}
-td{padding:20px;border-top:1px solid var(--cardline)}
+td{padding:18px 20px;border-top:1px solid var(--cardline)}
 th:first-child,td:first-child{padding-left:28px}
-tbody tr{transition:background .2s}
-tbody tr:hover{background:#F4EAD4}
+tbody tr{transition:background .2s}tbody tr:hover{background:#F4EAD4}
 td .hi{color:var(--muted);margin-left:6px}
-td.num{font-family:Fraunces,serif;font-size:20px;font-weight:600}
-td.dash{color:#B5A68A}
-.sub{background:#EFE4CC}
-.sub td{font-size:13px;font-weight:600;letter-spacing:.1em;color:var(--muted);padding-top:14px;padding-bottom:14px}
+td.num{font-family:Fraunces,serif;font-size:20px;font-weight:600;white-space:nowrap}
+td.dash{color:#9A8B70}
 .fine{margin:20px 0 0;font-size:14px;color:var(--muted);text-align:center}
 
 /* visit */
 .visit{padding:0 5% 112px}
-.visit-box{background:var(--red);color:#FFF6E6;border-radius:36px;overflow:hidden;display:flex;flex-wrap:wrap}
-.visit-box img{flex:1 1 420px;min-width:0;height:580px;object-fit:cover;object-position:center 30%}
-.visit-copy{flex:1 1 420px;min-width:0;padding:56px 48px;display:flex;flex-direction:column;justify-content:center;gap:24px}
+.visit-box{background:var(--red);color:#FFF6E6;border-radius:36px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.8fr) minmax(0,1.2fr)}
+.visit-box>img{width:100%;height:100%;min-height:520px;object-fit:cover;object-position:center 30%}
+.visit-box .vid{border:0;border-radius:0;aspect-ratio:auto;height:100%;min-height:520px}
+.visit-copy{padding:56px 44px;display:flex;flex-direction:column;justify-content:center;gap:22px}
 .visit-copy .eyebrow{color:#FFD58A}
-.visit-copy h2{margin:0;font-family:Fraunces,serif;font-weight:800;font-size:clamp(32px,3.6vw,52px);line-height:1.04}
-.info{display:flex;gap:14px;font-size:17px;line-height:1.5}
-.info svg{flex:none;margin-top:2px}
+.visit-copy h2{margin:0;font-family:Fraunces,serif;font-weight:800;font-size:clamp(32px,3.4vw,48px);line-height:1.04}
+.info{display:flex;gap:14px;font-size:17px;line-height:1.5}.info svg{flex:none;margin-top:2px}
 .info a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,246,230,.4)}
-.btn-cream{background:#FFF6E6;color:var(--red)}
-.btn-line{border:1px solid #F2B8A8;color:#FFF6E6;font-weight:500}
-@media (max-width:560px){.visit-box img{height:380px}.visit-copy{padding:40px 28px}}
-
-/* footer */
-footer{background:var(--ink);color:var(--mutedd);padding:80px 5% 40px}
-.word{font-family:'Tiro Devanagari Hindi',serif;color:var(--gold);font-size:clamp(52px,11vw,168px);line-height:1;margin-bottom:40px}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;padding-top:28px;border-top:1px solid var(--line);font-size:14px}
-
-/* floating whatsapp */
-.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.25);transition:transform .2s}
-.wa:hover{transform:scale(1.08)}
-
-/* reveal */
-.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
-.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.marq,.float,.dot{animation:none}.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.btn-cream{background:#FFF6E6;color:var(--red)}.btn-line{border:1px solid #F2B8A8;color:#FFF6E6;font-weight:500}
+@media(max-width:1000px){.visit-box{grid-template-columns:repeat(2,minmax(0,1fr))}.visit-copy{grid-column:1/-1}.visit-box>img,.visit-box .vid{min-height:420px}}
+@media(max-width:560px){.visit-copy{padding:40px 26px}.visit-box>img,.visit-box .vid{min-height:320px}}
 </style>
 </head>
 <body>
 
 <header id="hdr">
  <nav class="wrap" aria-label="Main">
-  <a href="#top" class="logo"><span class="logo-mark hi">ॐ</span><span><b>Om Kachchi Ghani</b><small>OM TRADERS · JAIPUR</small></span></a>
+  <a href="./" class="logo"><span class="logo-mark hi">ॐ</span><span><b>Om Kachchi Ghani</b><small>OM TRADERS · JAIPUR</small></span></a>
   <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <div class="links" id="links">
-   <a href="#oils">Our oils</a><a href="#process">How we make it</a><a href="#pricing">Price list</a><a href="#visit">Visit us</a>
+   <a href="#oils">Our oils</a><a href="how-we-make-it.html">How it's made</a><a href="#pricing">Price list</a><a href="#visit">Visit us</a>
    <a class="btn btn-gold" href="https://wa.me/919314887870">Order on WhatsApp</a>
   </div>
  </nav>
 </header>
 
-<main id="top">
+<main>
 <section class="hero dark">
  <div class="wrap hero-grid">
   <div class="hero-copy">
-   <span class="pill rv"><span class="dot"></span><span class="hi">लकड़ी वाली तेल घाणी</span> · Wood-pressed in Durgapura</span>
+   <span class="pill rv"><span class="dot"></span><span class="hi">लकड़ी वाली तेल घाणी</span> · Durgapura, Jaipur</span>
    <h1 class="rv">Pure oil, pressed slowly on <em>wood</em> — the way it always was.</h1>
    <p class="lead rv">Mustard, groundnut, til, coconut and more — pressed fresh in a traditional kachchi ghani right in our shop. No heat, no chemicals, nothing added. Just seeds and patience.</p>
    <div class="ctas rv">
     <a class="btn btn-gold" href="#pricing">See price list</a>
-    <a class="btn btn-ghost" href="tel:+919314887870">Call 93148 87870</a>
+    <a class="btn btn-ghost" href="how-we-make-it.html">Watch how it's made <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
    </div>
    <div class="stats rv">
     <div class="stat"><b>100%</b><span>Purity guarantee</span></div>
@@ -215,13 +146,13 @@ footer{background:var(--ink);color:var(--mutedd);padding:80px 5% 40px}
     <div class="stat"><b>Fixed</b><span>Rate for every customer</span></div>
    </div>
   </div>
-  <div class="hero-art rv">
-   <img class="tall" src="img/yellow-mustard.jpg" alt="Om Traders yellow mustard oil bottle" width="952" height="1269" fetchpriority="high">
-   <img class="sq" src="img/mustard.jpg" alt="Om Traders mustard oil bottle" width="952" height="1269">
-   <div class="hero-badge float">
-    <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1C1710" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c3.5 4.6 6 8 6 11.2A6 6 0 0 1 6 13.7C6 10.5 8.5 7.1 12 2.5z"/><path d="M9 14.5a3 3 0 0 0 3 3"/></svg>
-    <div><div class="hi">शुद्ध ताज़ा तेल</div><small>Pressed fresh, sold fresh. FSSAI licensed.</small></div>
-   </div>
+  <div class="stage rv" aria-label="Om Traders oil bottles">
+   <div class="ring"></div><div class="sun"></div><div class="shadow-pl"></div>
+   <img class="btl l float" src="img/cut/mustard.webp" alt="Mustard oil bottle" width="285" height="985">
+   <img class="btl c float" src="img/cut/yellow-mustard.webp" alt="Yellow mustard oil bottle" width="271" height="941" fetchpriority="high">
+   <img class="btl r float" src="img/cut/groundnut.webp" alt="Groundnut oil bottle" width="206" height="699">
+   <div class="tagf float" style="top:70px;left:2%"><b>₹260</b>Mustard · per litre</div>
+   <div class="tagf float" style="top:150px;right:0;animation-delay:-3s"><b>FSSAI</b>Licensed &amp; pure</div>
   </div>
  </div>
 </section>
@@ -237,7 +168,7 @@ footer{background:var(--ink);color:var(--mutedd);padding:80px 5% 40px}
  <div class="wrap">
   <div class="head">
    <div class="rv"><div class="eyebrow">Our oils &amp; ghee</div><h2 class="title">Everyday essentials, straight from the ghani.</h2></div>
-   <div class="rv" style="display:flex;flex-direction:column;gap:14px;align-items:flex-start">
+   <div class="rv" style="display:flex;flex-direction:column;gap:12px;align-items:flex-start">
     <span style="font-size:14px;color:var(--muted)">Show prices for</span>
     <div class="toggle" role="group" aria-label="Price unit">
      <button type="button" data-unit="l" aria-pressed="true">Litre (910 g)</button>
@@ -247,63 +178,43 @@ footer{background:var(--ink);color:var(--mutedd);padding:80px 5% 40px}
    </div>
   </div>
   <div class="grid">
-
    <article class="card rv">
-    <div class="ph"><img src="img/mustard.jpg" alt="Mustard oil" loading="lazy" width="952" height="1269"><span class="tag">BESTSELLER</span></div>
-    <div class="body">
-     <div class="nm"><h3>Mustard Oil</h3><span class="hi">सरसों</span></div>
+    <div class="shot" style="--tint:#E9C9A0"><span class="tag">BESTSELLER</span><img src="img/cut/mustard.webp" alt="Om Traders mustard oil bottle" loading="lazy" width="285" height="985"></div>
+    <div class="body"><div class="nm"><h3>Mustard Oil</h3><span class="hi">सरसों</span></div>
      <p>Bold, pungent, deep amber. The heart of every Rajasthani kitchen — for tadka, pickles and massage.</p>
-     <div class="price" data-l="260" data-kg="280" data-tin="3900"><span class="u">per litre</span><span class="v">₹260</span></div>
-    </div>
+     <div class="price" data-l="260" data-kg="280" data-tin="3900"><span class="u">per litre</span><span class="v">₹260</span></div></div>
    </article>
-
    <article class="card rv">
-    <div class="ph"><img src="img/yellow-mustard.jpg" alt="Yellow mustard oil" loading="lazy" width="952" height="1269"></div>
-    <div class="body">
-     <div class="nm"><h3>Yellow Mustard</h3><span class="hi">पीली सरसों</span></div>
+    <div class="shot" style="--tint:#F3DA97"><img src="img/cut/yellow-mustard.webp" alt="Om Traders yellow mustard oil bottle" loading="lazy" width="271" height="941"></div>
+    <div class="body"><div class="nm"><h3>Yellow Mustard</h3><span class="hi">पीली सरसों</span></div>
      <p>Golden and milder than black mustard, with a gentle bite. Lovely for everyday sabzi and parathas.</p>
-     <div class="price" data-l="355" data-kg="390" data-tin=""><span class="u">per litre</span><span class="v">₹355</span></div>
-    </div>
+     <div class="price" data-l="355" data-kg="390" data-tin=""><span class="u">per litre</span><span class="v">₹355</span></div></div>
    </article>
-
    <article class="card rv">
-    <div class="ph"><img src="img/groundnut.jpg" alt="Groundnut oil" loading="lazy" width="762" height="1015"></div>
-    <div class="body">
-     <div class="nm"><h3>Groundnut Oil</h3><span class="hi">मूंगफली</span></div>
+    <div class="shot" style="--tint:#F6E7A8"><img src="img/cut/groundnut.webp" alt="Om Traders groundnut oil bottle" loading="lazy" width="206" height="699"></div>
+    <div class="body"><div class="nm"><h3>Groundnut Oil</h3><span class="hi">मूंगफली</span></div>
      <p>Light, nutty and clean-tasting. Our go-to for frying, pooris and namkeen.</p>
-     <div class="price" data-l="270" data-kg="296" data-tin="4215"><span class="u">per litre</span><span class="v">₹270</span></div>
-    </div>
+     <div class="price" data-l="270" data-kg="296" data-tin="4215"><span class="u">per litre</span><span class="v">₹270</span></div></div>
    </article>
-
    <article class="card rv">
-    <div class="ph"><img src="img/til.jpg" alt="Sesame (til) oil" loading="lazy" width="952" height="1269"></div>
-    <div class="body">
-     <div class="nm"><h3>Sesame Oil</h3><span class="hi">तिल</span></div>
+    <div class="shot" style="--tint:#E4C3A4"><img src="img/cut/til.webp" alt="Om Traders sesame (til) oil bottle" loading="lazy" width="276" height="941"></div>
+    <div class="body"><div class="nm"><h3>Sesame Oil</h3><span class="hi">तिल</span></div>
      <p>Rich, warm and aromatic. A winter favourite for cooking, laddoos and massage.</p>
-     <div class="price" data-l="400" data-kg="440" data-tin=""><span class="u">per litre</span><span class="v">₹400</span></div>
-    </div>
+     <div class="price" data-l="400" data-kg="440" data-tin=""><span class="u">per litre</span><span class="v">₹400</span></div></div>
    </article>
-
    <article class="card rv">
-    <div class="ph"><img src="img/coconut.jpg" alt="Coconut oil jar" loading="lazy" width="952" height="1269" style="object-position:center 40%"></div>
-    <div class="body">
-     <div class="nm"><h3>Coconut Oil</h3><span class="hi">नारियल</span></div>
+    <div class="shot" style="--tint:#D9E4DD"><img class="wide" src="img/cut/coconut.webp" alt="Om Traders coconut oil jar" loading="lazy" width="416" height="677"></div>
+    <div class="body"><div class="nm"><h3>Coconut Oil</h3><span class="hi">नारियल</span></div>
      <p>Pure white, sets solid in winter — the sign of real oil. For hair, skin and cooking.</p>
-     <div class="price" data-l="750" data-kg="825" data-tin=""><span class="u">per litre</span><span class="v">₹750</span></div>
-    </div>
+     <div class="price" data-l="750" data-kg="825" data-tin=""><span class="u">per litre</span><span class="v">₹750</span></div></div>
    </article>
-
    <article class="card rv">
-    <div class="ph"><img src="img/ghee.jpg" alt="Desi cow ghee jar" loading="lazy" width="952" height="1269"></div>
-    <div class="body">
-     <div class="nm"><h3>Desi Cow Ghee</h3><span class="hi">देसी घी</span></div>
+    <div class="shot" style="--tint:#F1D38C"><img class="wide" src="img/cut/ghee.webp" alt="Om Traders desi cow ghee jar" loading="lazy" width="422" height="615"></div>
+    <div class="body"><div class="nm"><h3>Desi Cow Ghee</h3><span class="hi">देसी घी</span></div>
      <p><span class="hi">देसी गाय का शुद्ध ताज़ा घी।</span> Grainy, golden and fragrant — the way ghee should smell.</p>
-     <div class="price fixed"><span class="u">price</span><a class="v na" href="tel:+919314887870">Ask at the shop →</a></div>
-    </div>
+     <div class="price"><span class="u">price</span><a class="v na" href="tel:+919314887870">Ask at the shop →</a></div></div>
    </article>
-
   </div>
-
   <div class="spec rv">
    <div class="spec-h"><div class="eyebrow" style="color:var(--gold)">Speciality oils</div><h3>Small-batch oils, sold by the 100 g.</h3></div>
    <div class="spec-list">
@@ -317,20 +228,22 @@ footer{background:var(--ink);color:var(--mutedd);padding:80px 5% 40px}
  </div>
 </section>
 
-<section id="process" class="dark">
+<section id="inside" class="dark">
  <div class="wrap">
   <div class="head">
-   <div class="rv"><div class="eyebrow">How we make it</div><h2 class="title">From seed to bottle, in front of your eyes.</h2></div>
-   <p class="rv">Our wooden ghani turns slowly, so the oil stays cool and keeps its natural taste, colour and aroma. Walk in any day and watch it run.</p>
+   <div class="rv"><div class="eyebrow">Inside our ghani</div><h2 class="title">Real videos from our shop floor.</h2></div>
+   <p class="rv">No studio, no stock footage — just our ghani turning, seeds crushing and fresh oil running, filmed in Durgapura.</p>
   </div>
-  <div class="steps">
-   <div class="step rv"><div class="top"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#E6A419" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="2.5"/><circle cx="15" cy="7" r="2.5"/><circle cx="12" cy="14" r="2.5"/><circle cx="17" cy="15" r="2"/><circle cx="7" cy="16" r="2"/></svg><span class="num">01</span></div><h3>Choose the seed</h3><p>Whole mustard, groundnut, til and coconut — bold, clean and fully ripe.</p></div>
-   <div class="step rv"><div class="top"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#E6A419" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span class="num">02</span></div><h3>Clean &amp; dry</h3><p>Seeds are sieved of stones and dust and dried, so the oil comes out clear.</p></div>
-   <div class="step gold rv"><div class="top"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1C1710" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16l-2 9H6z"/><path d="M12 3v11"/><path d="M8 5l4-2 4 2"/></svg><span class="num">03</span></div><h3>Slow press on wood</h3><p>Into our <span class="hi">लकड़ी की घाणी</span>. A wooden pestle grinds them slowly — no heat, no chemicals.</p></div>
-   <div class="step rv"><div class="top"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#E6A419" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg><span class="num">04</span></div><h3>Settle &amp; filter</h3><p>The fresh oil rests, then is filtered so only clear, pure oil goes into the bottle.</p></div>
-   <div class="step rv"><div class="top"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#E6A419" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2h4v3l2 3v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8l2-3z"/><path d="M8 12h8"/></svg><span class="num">05</span></div><h3>Bottled fresh</h3><p>Packed in small batches under our yellow Om Traders label, so what you take home is truly <span class="hi">ताज़ा</span>.</p></div>
+  <div class="reel">
+   <div class="vid rv"><video muted loop playsinline preload="metadata" poster="videos/press.jpg"><source src="videos/press.mp4" type="video/mp4"></video><div class="ph"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg>Video coming soon</div><button class="snd" type="button" aria-label="Turn sound on" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></button><div class="cap">Fresh oil from the press<small>Straight into the strainer</small></div></div>
+   <div class="vid rv"><video muted loop playsinline preload="metadata" poster="videos/ghani-wood.jpg"><source src="videos/ghani-wood.mp4" type="video/mp4"></video><div class="ph"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg>Video coming soon</div><button class="snd" type="button" aria-label="Turn sound on" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></button><div class="cap">Mustard seed in the ghani<small><span class="hi">लकड़ी की घाणी</span></small></div></div>
+   <div class="vid rv"><video muted loop playsinline preload="metadata" poster="videos/ghani-seeds.jpg"><source src="videos/ghani-seeds.mp4" type="video/mp4"></video><div class="ph"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg>Video coming soon</div><button class="snd" type="button" aria-label="Turn sound on" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></button><div class="cap">Seeds, slowly crushed<small>No heat, no chemicals</small></div></div>
+   <div class="vid rv"><video muted loop playsinline preload="metadata" poster="videos/almonds.jpg"><source src="videos/almonds.mp4" type="video/mp4"></video><div class="ph"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg>Video coming soon</div><button class="snd" type="button" aria-label="Turn sound on" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></button><div class="cap">Almonds into the expeller<small>For our almond oil</small></div></div>
   </div>
-  <div class="ticks rv"><span>✓ No heat</span><span>✓ No chemicals</span><span>✓ No blending</span><span>✓ Pressed in-shop</span><span>✓ FSSAI 22222066000483</span></div>
+  <div class="inside-foot rv">
+   <div class="ticks"><span>✓ No heat</span><span>✓ No chemicals</span><span>✓ No blending</span><span>✓ Pressed in-shop</span><span>✓ FSSAI 22222066000483</span></div>
+   <a class="btn btn-gold" href="how-we-make-it.html">See how our oil is made <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
  </div>
 </section>
 
@@ -344,38 +257,37 @@ footer{background:var(--ink);color:var(--mutedd);padding:80px 5% 40px}
   </div>
   <div class="table-box rv">
    <table>
-    <thead><tr><th>Oil</th><th>Litre<small>910 g</small></th><th>Kilo<small>1000 g</small></th><th>Tin<small>15 kg</small></th></tr></thead>
+    <thead><tr><th scope="col">Oil</th><th scope="col">Litre<small>910 g</small></th><th scope="col">Kilo<small>1000 g</small></th><th scope="col">Tin<small>15 kg</small></th></tr></thead>
     <tbody>
      <tr><td><strong>Mustard</strong><span class="hi">सरसों</span></td><td class="num">₹260</td><td class="num">₹280</td><td class="num">₹3,900</td></tr>
      <tr><td><strong>Yellow Mustard</strong><span class="hi">पीली सरसों</span></td><td class="num">₹355</td><td class="num">₹390</td><td class="dash">On request</td></tr>
      <tr><td><strong>Groundnut</strong><span class="hi">मूंगफली</span></td><td class="num">₹270</td><td class="num">₹296</td><td class="num">₹4,215</td></tr>
      <tr><td><strong>Coconut</strong><span class="hi">नारियल</span></td><td class="num">₹750</td><td class="num">₹825</td><td class="dash">—</td></tr>
      <tr><td><strong>Sesame</strong><span class="hi">तिल</span></td><td class="num">₹400</td><td class="num">₹440</td><td class="dash">—</td></tr>
-    </tbody>
-    <tbody>
      <tr><th scope="col">Speciality oil</th><th scope="col">100 g</th><th scope="col">Kilo<small>1000 g</small></th><th></th></tr>
-     <tr><td><strong>Almond</strong><span class="hi">बादाम</span></td><td class="num">₹350</td><td class="num">₹3,500</td><td class="dash"></td></tr>
-     <tr><td><strong>Kalonji</strong><span class="hi">कलौंजी</span></td><td class="num">₹300</td><td class="num">₹3,000</td><td class="dash"></td></tr>
-     <tr><td><strong>Walnut</strong><span class="hi">अखरोट</span></td><td class="num">₹350</td><td class="dash">—</td><td class="dash"></td></tr>
-     <tr><td><strong>Flaxseed</strong><span class="hi">अलसी</span></td><td class="num">₹60</td><td class="num">₹600</td><td class="dash"></td></tr>
-     <tr><td><strong>Castor</strong><span class="hi">अरंडी</span></td><td class="num">₹50</td><td class="num">₹500</td><td class="dash"></td></tr>
+     <tr><td><strong>Almond</strong><span class="hi">बादाम</span></td><td class="num">₹350</td><td class="num">₹3,500</td><td></td></tr>
+     <tr><td><strong>Kalonji</strong><span class="hi">कलौंजी</span></td><td class="num">₹300</td><td class="num">₹3,000</td><td></td></tr>
+     <tr><td><strong>Walnut</strong><span class="hi">अखरोट</span></td><td class="num">₹350</td><td class="dash">—</td><td></td></tr>
+     <tr><td><strong>Flaxseed</strong><span class="hi">अलसी</span></td><td class="num">₹60</td><td class="num">₹600</td><td></td></tr>
+     <tr><td><strong>Castor</strong><span class="hi">अरंडी</span></td><td class="num">₹50</td><td class="num">₹500</td><td></td></tr>
     </tbody>
    </table>
   </div>
-  <p class="fine">Desi cow ghee and bulk orders: call <a href="tel:+919314887870" style="text-decoration:underline">93148 87870</a> for today's rate.</p>
+  <p class="fine">Desi cow ghee and bulk orders: call 93148 87870 for today's rate.</p>
  </div>
 </section>
 
 <section class="visit" id="visit">
  <div class="wrap visit-box rv">
   <img src="img/shop.jpg" alt="Om Kachchi Ghani shop front in Durgapura, Jaipur" loading="lazy" width="952" height="1269">
+  <div class="vid"><video muted loop playsinline preload="metadata" poster="videos/shop-tour.jpg"><source src="videos/shop-tour.mp4" type="video/mp4"></video><div class="ph"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg>Video coming soon</div><button class="snd" type="button" aria-label="Turn sound on" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></button><div class="cap">A walk through our shop<small>Tap the speaker to listen</small></div></div>
   <div class="visit-copy">
    <div class="eyebrow">Visit the ghani</div>
    <h2>Come see your oil being made.</h2>
    <div class="info"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD58A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Shop No. 2, Maharani Farm Puliya,<br>Durgapura, Jaipur</span></div>
    <div class="info"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD58A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span><a href="tel:+919314887870">93148 87870</a> · <a href="tel:+918619752838">86197 52838</a></span></div>
    <div class="info"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD58A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 9h1.5a2.5 2.5 0 0 1 0 5H17"/></svg><span>Also at the counter: <strong>Shri Om Chai</strong> — fresh tea from Assam's gardens.</span></div>
-   <div class="ctas" style="padding-top:8px">
+   <div class="ctas" style="padding-top:6px">
     <a class="btn btn-cream" href="https://wa.me/919314887870">Order on WhatsApp</a>
     <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Maharani+Farm+Puliya+Durgapura+Jaipur" target="_blank" rel="noopener">Get directions</a>
    </div>
@@ -387,44 +299,12 @@ footer{background:var(--ink);color:var(--mutedd);padding:80px 5% 40px}
 <footer>
  <div class="wrap">
   <div class="word">ओम कच्ची घाणी</div>
-  <div class="foot"><span>© <span id="yr">2026</span> Om Traders · Wood-pressed oils &amp; desi ghee · Durgapura, Jaipur</span><span class="hi">100% शुद्धता की गारंटी</span></div>
+  <div class="foot"><span>© <span id="yr">2026</span> Om Traders · Wood-pressed oils &amp; desi ghee · Durgapura, Jaipur</span><span><a href="how-we-make-it.html" style="text-decoration:underline">How our oil is made</a> · <span class="hi">100% शुद्धता की गारंटी</span></span></div>
  </div>
 </footer>
 
 <a class="wa" href="https://wa.me/919314887870" aria-label="Order on WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg></a>
 
-<script>
-(function(){
- // mobile menu
- var mb=document.getElementById('menuBtn'),ln=document.getElementById('links');
- mb.addEventListener('click',function(){var o=ln.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
- ln.addEventListener('click',function(e){if(e.target.tagName==='A'){ln.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
- // header hide on scroll down, show on scroll up
- var h=document.getElementById('hdr'),last=0;
- addEventListener('scroll',function(){var y=scrollY;h.classList.toggle('shadow',y>10);h.classList.toggle('hide',y>last&&y>400&&!ln.classList.contains('open'));last=y},{passive:true});
- // reveal on scroll
- var els=document.querySelectorAll('.rv');
- if('IntersectionObserver' in window){
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
-  els.forEach(function(el,i){el.style.transitionDelay=(i%3)*80+'ms';io.observe(el)});
- } else els.forEach(function(el){el.classList.add('in')});
- // price unit toggle
- var labels={l:'per litre',kg:'per kilo',tin:'per 15 kg tin'};
- var fmt=function(n){return '₹'+Number(n).toLocaleString('en-IN')};
- document.querySelectorAll('.toggle button').forEach(function(b){
-  b.addEventListener('click',function(){
-   var u=b.dataset.unit;
-   document.querySelectorAll('.toggle button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
-   document.querySelectorAll('.price[data-l]').forEach(function(p){
-    var v=p.dataset[u],s=p.querySelector('.v');
-    p.querySelector('.u').textContent=labels[u];
-    s.style.opacity=0;
-    setTimeout(function(){if(v){s.textContent=fmt(v);s.classList.remove('na')}else{s.textContent='Not in tins';s.classList.add('na')}s.style.opacity=1},180);
-   });
-  });
- });
- document.getElementById('yr').textContent=new Date().getFullYear();
-})();
-</script>
+<script src="js/site.js"></script>
 </body>
 </html>
